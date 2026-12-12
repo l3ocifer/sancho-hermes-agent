@@ -13,7 +13,7 @@ resources:
   - service.yaml
   - ingressroute.yaml
   - deployment.yaml
-  - cron-reconcile-job.yaml
+  # cron-reconcile-job.yaml stays out of Argo sync while the agent is suspended.
 
 configMapGenerator:
   - name: sancho-persona
